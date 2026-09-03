@@ -1,3 +1,6 @@
+## Current 1.4.0 build - 03.09.2026.
+
+Current production build adds **Account / Mail / Connection Rescue** and **Network Discovery / Asset Scanner V1-V5** while retaining all existing SysAdmin Hub modules. The public download artifact is ZgDataToolkit-1.4.0-win-x64.zip; ZgDataToolkit-latest-win-x64.zip points to the same current build.
 # ZgData Toolkit Download
 
 SluĹľbeni repozitorij za distribuciju aplikacije **ZgData Toolkit** i objavu stranice `toolkit.zgdata.hr`.

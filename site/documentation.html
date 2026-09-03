@@ -29,7 +29,7 @@ nav{padding:18px;position:sticky;top:18px;height:max-content}nav h3{margin:0 0 1
 <div class="wrap">
 <section class="hero">
 <h1>ZgData Toolkit 1.4.0</h1>
-<p>Centralni SysAdmin dijagnostički alat Zagreb Data: mreža i cloud, Apross, printeri, Windows resursi, storage, repair i performance dijagnostika u jednom sučelju.</p>
+<p>Centralni SysAdmin dijagnostički alat Zagreb Data: mreža i cloud, Apross, printeri, Windows resursi, storage, repair, account/connection rescue i napredni LAN asset discovery u jednom sučelju.</p>
 <div class="badges">
 <span class="badge green">Službena verzija 1.4.0</span>
 <span class="badge">Windows 10 / 11</span>
@@ -40,6 +40,8 @@ nav{padding:18px;position:sticky;top:18px;height:max-content}nav h3{margin:0 0 1
 <span class="badge">Windows Repair</span>
 <span class="badge">Performance / Full Gas</span>
 <span class="badge">Startup / Services</span>
+<span class="badge">Account / Connection Rescue</span>
+<span class="badge">Network Discovery / Asset Scanner</span>
 </div>
 </section>
 
@@ -58,6 +60,8 @@ nav{padding:18px;position:sticky;top:18px;height:max-content}nav h3{margin:0 0 1
 <a href="#repair">Windows Repair &amp; Health</a>
 <a href="#performance">Performance / Full Gas</a>
 <a href="#startup-services">Startup / Services</a>
+<a href="#account-rescue">Account / Connection Rescue</a>
+<a href="#network-discovery">Network Discovery / Asset Scanner</a>
 <a href="#reports">Izvještaji</a>
 <a href="#install">Instalacija</a>
 <a href="#new">Novo u aktualnom 1.4.0 buildu</a>
@@ -74,6 +78,8 @@ nav{padding:18px;position:sticky;top:18px;height:max-content}nav h3{margin:0 0 1
 <div class="module"><b>Windows Repair &amp; Health</b>DISM, SFC, Windows Update dijagnostika, live output, progress i Smart Repair.</div>
 <div class="module"><b>Performance / Full Gas</b>CPU, RAM, commit, paging, processor queue, process I/O, incidenti i performance verdict.</div>
 <div class="module"><b>Startup / Services</b>Startup inventar, Windows servisi, scheduled tasks, boot telemetry, alerti i kontrolirane akcije.</div>
+<div class="module"><b>Account / Connection Rescue</b>Outlook/mail inventar, Windows credentials bez izvlačenja passworda, mapped drive/NAS testovi, dependency impact i siguran reconnect.</div>
+<div class="module"><b>Network Discovery / Asset Scanner</b>LAN discovery, hostname/MAC/vendor, portovi i servisi, SMB shareovi, klasifikacija uređaja, Wake-on-LAN te snapshot/history usporedba.</div>
 <div class="module"><b>System Health</b>Windows build, uptime, disk, pending reboot, WHEA/storage/crash događaji i regionalni preduvjeti.</div>
 </div>
 </section>
@@ -176,6 +182,36 @@ nav{padding:18px;position:sticky;top:18px;height:max-content}nav h3{margin:0 0 1
 <li><b>Controlled changes:</b> pojedina startup stavka moze se privremeno disableati za test i kasnije vratiti. Preporucen je startup snapshot prije promjene.</li>
 <li><b>HTML report:</b> ukljucuje startup, services, tasks, boot telemetry, findings, alert status i collector status.</li>
 </ul></section>
+<section class="card" id="account-rescue"><h2>Account / Mail / Connection Rescue</h2>
+<p>Phase 8 proširuje Toolkit sigurnim workflowom za migracije korisnika, promjene lozinki i probleme s pristupom mrežnim resursima. Modul inventarizira konfiguraciju i testira postojeći pristup, ali ne izvlači niti prikazuje spremljene passworde.</p>
+<ul>
+<li><b>Outlook / Mail:</b> detekcija Outlook profila, adresa i korisnih registry/MAPI tragova te prečaci na Outlook i Mail profile.</li>
+<li><b>Credential inventory:</b> prikaz targeta, usernamea, tipa i persistencea iz Windows Credential Managera bez čitanja secret vrijednosti.</li>
+<li><b>Mapped drive / NAS:</b> aktivni i persistent/disconnected mapping, UNC, povezani credential target i korisničko ime.</li>
+<li><b>TEST CURRENT CREDENTIAL:</b> test stvarnog pristupa trenutne Windows sesije prema UNC-u; rezultat je WORKS / FAILS / UNKNOWN i nije pokušaj čitanja spremljene lozinke.</li>
+<li><b>Password impact:</b> prije promjene lozinke pregledava Windows servise i Scheduled Tasks te označava moguće dependencyje statusima OK / OBSERVE / ACTION REQUIRED.</li>
+<li><b>Reconnect / Replace Credential:</b> koristi Windows network-provider credential prompt; lozinka ostaje u Windows sigurnosnom dijalogu i ne prolazi kroz Toolkit.</li>
+<li>Akcije: COPY USERNAME, COPY TARGET, COPY UNC, OPEN SHARE, Credential Manager i browser password-manager prečaci.</li>
+<li><b>Chrome / Edge:</b> bolji UX za otvaranje službenog Password Managera i pronalazak odgovarajućeg zapisa bez dekripcije ili izvoza lozinki.</li>
+<li><b>License / Migration:</b> Windows i odabrani software/license identifikatori ostaju dostupni za pripremu migracije.</li>
+<li>HTML report iz sigurnosnih razloga ne uključuje passworde, credential blobove ni authentication tokene.</li>
+</ul>
+</section>
+
+<section class="card" id="network-discovery"><h2>Network Discovery / Asset Scanner</h2>
+<p>Phase 9 V1-V5 je napredni lokalni network scanner i asset-inventory modul namijenjen brzom snimanju nepoznate korisničke mreže i svakodnevnoj sysadmin dijagnostici.</p>
+<ul>
+<li><b>V1 - LAN Discovery:</b> automatski prepoznaje aktivni IPv4 adapter i CIDR, paralelno pronalazi uređaje te prikazuje IP, hostname, ping, MAC i vendor hint.</li>
+<li><b>V2 - Services / Ports:</b> QUICK / STANDARD / DEEP profili provjeravaju tipične servise kao SMB, RDP, HTTP/HTTPS, SSH, SQL, printer portove, SNMP, VNC, PostgreSQL i MySQL.</li>
+<li><b>V3 - SMB Shares:</b> share discovery, UNC prikaz i OPEN SHARE / COPY UNC workflow kada Windows dopušta enumeraciju.</li>
+<li><b>V4 - Asset Intelligence:</b> heuristička klasifikacija Windows PC/servera, Linuxa, Synology/QNAP NAS-a, printera, network appliancea, kamera/NVR-a i virtualiziranih hostova.</li>
+<li>Device Details i akcije: PING, OPEN WEB UI, OPEN SHARE, RDP, WAKE ON LAN, COPY IP, COPY HOSTNAME, COPY MAC i COPY UNC.</li>
+<li><b>V5 - History / Compare:</b> spremanje snapshotova i usporedba NEW / CHANGED / MISSING uređaja između skeniranja.</li>
+<li>HTML report i CSV export za inventar i daljnju analizu.</li>
+<li>Horizontalni pregled širokog inventara, čitljivi headeri i trajno označen odabrani uređaj i kada fokus prijeđe na ACTION gumbe.</li>
+</ul>
+<div class="note warn"><b>MAC ograničenje:</b> krajnji MAC je pouzdan za uređaje na istom Layer-2 segmentu. Iza routera/VLAN-a obični ARP/neighbor discovery ne može prikazati MAC udaljenog endpointa. Toolkit ne bundla Nmap/Npcap.</div>
+</section>
 <section class="card" id="reports"><h2>Izvještaji</h2>
 <ul>
 <li>Network &amp; Cloud HTML report.</li><li>Apross HTML/CSV + timeline.</li><li>Resource Guard trend/graf podaci.</li><li>Printer report + action log.</li><li>System Health HTML report.</li><li>Storage / SMART HTML report sa session analysisom, diskovima, volumenima, procesima, timelineom i storage eventima.</li><li>Windows Repair HTML report i servisni logovi.</li><li>Performance HTML report sa session verdictom i incident correlationom.</li></ul></section>

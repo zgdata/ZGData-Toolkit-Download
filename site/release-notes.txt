@@ -1,3 +1,31 @@
+ZGDATA TOOLKIT 1.4.0 - CURRENT BUILD - 03.09.2026.
+
+NOVO - ACCOUNT / MAIL / CONNECTION RESCUE
+- Outlook/Mail profile inventory i sigurni migration prečaci.
+- Windows Credential inventory prikazuje target/username/type/persist bez izvlačenja passworda.
+- Mapped drive/NAS inventory uključuje aktivne i persistent/disconnected mappinge.
+- TEST CURRENT CREDENTIAL testira stvarni pristup trenutne Windows sesije; WORKS / FAILS / UNKNOWN.
+- Password-impact analiza provjerava Windows Services i Scheduled Tasks dependencyje prije promjene credentialsa.
+- Reconnect / Replace Credential koristi Windows sigurnosni prompt; password ne prolazi kroz Toolkit.
+- COPY USERNAME / TARGET / UNC, OPEN SHARE i statusi OK / OBSERVE / ACTION REQUIRED.
+- Poboljšan Chrome/Edge Password Manager workflow.
+- License / Migration funkcije ostaju uključene; nema demo credential dijela.
+
+NOVO - NETWORK DISCOVERY / ASSET SCANNER V1-V5
+- Automatska detekcija lokalnog adaptera i CIDR mreže.
+- Paralelni LAN discovery: IP, hostname, ping, MAC i vendor hint.
+- QUICK / STANDARD / DEEP service/port discovery.
+- SMB share discovery i UNC workflow.
+- Device classification za Windows, Linux, NAS, printere, network appliance, kamere/NVR i VM/host uređaje.
+- Device actions: PING, OPEN WEB UI, OPEN SHARE, RDP, WAKE ON LAN i COPY akcije.
+- Snapshot/history compare: NEW / CHANGED / MISSING.
+- HTML report i CSV export.
+- UI polish: čitljivi DataGrid/SMB headeri, horizontalni scroll i odabrani uređaj ostaje vizualno označen dok se koriste ACTION gumbi.
+
+PUBLISH
+- Production artifact: ZgDataToolkit-1.4.0-win-x64.zip
+- SHA256: 2948d35813fa3c5acebafe120e4ce0cb320b2e33b34a15fe6f6ceecb6bbd1717
+- ZgDataToolkit-latest-win-x64.zip osvježen je istim aktualnim buildom.
 ZgData Toolkit - Novosti i povijest verzija
 ================================================
 

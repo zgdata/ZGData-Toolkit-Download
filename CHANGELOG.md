@@ -1,3 +1,9 @@
+## 1.4.0 current build - 2026-09-03
+
+- Account / Mail / Connection Rescue: credential impact, mapped drive/NAS rescue, service/task dependencies, safe reconnect and browser password-manager UX.
+- Network Discovery / Asset Scanner V1-V5: LAN inventory, hostname/MAC/vendor, service/port discovery, SMB shares, device classification, Wake-on-LAN, history/compare and HTML/CSV reports.
+- Network Discovery UI polish: readable headers, horizontal scrolling, Device Details action feedback and persistent selected-row highlight.
+- Production artifact SHA256: $ArtifactSha
 ## 1.4.0 expanded build - 2026-08-19
 
 - Storage / SMART Diagnostics
