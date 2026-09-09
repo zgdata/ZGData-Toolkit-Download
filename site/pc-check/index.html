@@ -7,31 +7,31 @@
   <meta name="theme-color" content="#f5fbff">
   <title>ZGData PC Check | Ocijeni moje računalo</title>
   <style>
-    :root{--navy:#102b43;--text:#17324d;--muted:#6f8195;--line:#dce7ef;--green:#07947f;--blue:#178ee6;--card:#fff;--bg:#f4f8fb;--shadow:0 24px 70px rgba(22,54,92,.14)}
+    :root{--navy:#102b43;--text:#17324d;--muted:#6f8195;--line:#dce7ef;--green:#07947f;--card:#fff;--bg:#f4f8fb;--shadow:0 24px 70px rgba(22,54,92,.14)}
     *{box-sizing:border-box}
     body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--text);background:radial-gradient(circle at 8% 12%,rgba(39,164,255,.10),transparent 31%),radial-gradient(circle at 90% 15%,rgba(7,148,127,.10),transparent 28%),var(--bg);min-height:100vh}
     body::before{content:"";display:block;height:4px;background:linear-gradient(90deg,#ffd318 0 22%,#ff7d18 22% 45%,#1ca8eb 45% 77%,#24ba55 77% 100%)}
-    .page{width:min(1160px,calc(100% - 30px));margin:0 auto;padding:28px 0 36px}
-    .brand{display:flex;justify-content:center;margin-bottom:18px}.brand img{width:min(320px,72vw);height:auto}
+    .page{width:min(1160px,calc(100% - 30px));margin:0 auto;padding:25px 0 36px}
+    .brand{display:flex;justify-content:center;margin-bottom:18px}.brand a{display:flex;align-items:center;gap:14px;text-decoration:none;color:#102b43}.brand-mark{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;background:#07947f;color:#fff;font-weight:900;font-size:20px;box-shadow:0 12px 30px rgba(7,148,127,.20)}.brand-name{font-weight:900;font-size:31px;letter-spacing:-.035em}.brand-sub{padding-left:14px;border-left:1px solid #cbd8e4;color:#72839a;font-size:12px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;line-height:1.35}
     .hero{background:var(--card);border:1px solid rgba(15,50,90,.08);border-radius:26px;box-shadow:var(--shadow);overflow:hidden}
     .top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr)}
     .intro{padding:48px 48px 40px;background:linear-gradient(150deg,#102b43,#153c5b);color:#fff}
     .eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:#82dfd2;margin-bottom:16px}
     h1{font-size:52px;line-height:.98;letter-spacing:-.045em;margin:0 0 18px}.lead{font-size:19px;line-height:1.55;color:#dce8f2;margin:0 0 25px;max-width:650px}
-    .cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 22px;border-radius:12px;background:#09a68e;color:white;text-decoration:none;font-weight:850;font-size:16px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
-    .cta:hover{transform:translateY(-1px)}.small-link{display:inline-block;margin-left:14px;color:#dce8f2;text-decoration:none;font-size:14px;font-weight:700}
+    .cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 22px;border-radius:12px;background:#09a68e;color:white;text-decoration:none;font-weight:850;font-size:16px;box-shadow:0 14px 30px rgba(0,0,0,.18)}.cta:hover{transform:translateY(-1px)}.small-link{display:inline-block;margin-left:14px;color:#dce8f2;text-decoration:none;font-size:14px;font-weight:700}
+    .download-note{margin:13px 0 0;color:#b9cad8;font-size:12px;line-height:1.45}
     .panel{padding:42px 42px 36px}.panel h2{font-size:26px;margin:0 0 18px}.checks{display:grid;gap:12px}.check{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);background:#f9fbfd;border-radius:14px;padding:14px 15px}.dot{width:10px;height:10px;border-radius:50%;background:var(--green);margin-top:5px;flex:none}.check b{display:block;margin-bottom:3px}.check span{font-size:13px;color:var(--muted);line-height:1.45}
     .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{border:1px solid #cddae6;background:#f8fbfd;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:750;color:#53677d}
     .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 32px 32px}.step{background:#f8fafc;border:1px solid var(--line);border-radius:16px;padding:17px}.n{width:30px;height:30px;border-radius:9px;background:#e5f8f4;color:#087d6d;font-weight:900;display:grid;place-items:center;margin-bottom:10px}.step b{display:block;margin-bottom:6px}.step p{font-size:13px;color:var(--muted);line-height:1.5;margin:0}
     .privacy{margin:0 32px 32px;border-radius:16px;padding:18px 20px;background:#fff8e6;border:1px solid #f0d58b;color:#66511b;font-size:13px;line-height:1.55}.privacy b{color:#4b3b11}
     .footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:18px 32px;border-top:1px solid var(--line);color:#75849a;font-size:12px}.footer-row a{color:#087dcc;text-decoration:none;font-weight:800}
     @media(max-width:850px){.top{grid-template-columns:1fr}.intro,.panel{padding:32px 26px}.steps{grid-template-columns:1fr;padding:0 18px 18px}.privacy{margin:0 18px 18px}.footer-row{padding:18px;flex-direction:column;align-items:flex-start}h1{font-size:42px}}
-    @media(max-width:520px){.page{width:calc(100% - 16px);padding-top:18px}.intro,.panel{padding:25px 19px}h1{font-size:36px}.lead{font-size:16px}.cta{width:100%}.small-link{display:block;margin:13px 0 0}}
+    @media(max-width:520px){.page{width:calc(100% - 16px);padding-top:16px}.brand{justify-content:flex-start;padding-left:8px}.brand-mark{width:44px;height:44px;border-radius:11px}.brand-name{font-size:26px}.brand-sub{font-size:10px;padding-left:10px}.intro,.panel{padding:25px 19px}h1{font-size:36px}.lead{font-size:16px}.cta{width:100%}.small-link{display:block;margin:13px 0 0}}
   </style>
 </head>
 <body>
   <main class="page">
-    <div class="brand"><a href="../" aria-label="Natrag na ZGData Toolkit"><img src="../assets/ZgDataToolkit-logo.png?v=pc-check-041" alt="Zagreb Data - Vaš IT partner"></a></div>
+    <div class="brand"><a href="../" aria-label="Natrag na ZGData Toolkit"><span class="brand-mark">ZD</span><span class="brand-name">ZGData</span><span class="brand-sub">PC Check<br>Vaš IT partner</span></a></div>
     <section class="hero">
       <div class="top">
         <div class="intro">
@@ -40,12 +40,13 @@
           <p class="lead">Jednim pokretanjem provjerite hardver, Windows, disk, memoriju i mrežu. Rezultat se sigurno šalje Zagreb Data podršci radi pregleda, usporedbe i planiranja nadogradnji.</p>
           <a class="cta" href="https://diag.zgdata.hr/pc-check/download/ZGData.PCCheck.exe">↓&nbsp; Preuzmi ZGData PC Check</a>
           <a class="small-link" href="../">Natrag na Toolkit</a>
+          <p class="download-note">Windows 10 / 11 · jedna EXE datoteka · bez instalacije</p>
         </div>
         <div class="panel">
           <h2>Što provjerava?</h2>
           <div class="checks">
             <div class="check"><span class="dot"></span><div><b>Procesor i platforma</b><span>Model, generacija/platforma, jezgre i dostupni podaci o starosti.</span></div></div>
-            <div class="check"><span class="dot"></span><div><b>Disk i memorija</b><span>HDD/SATA SSD/NVMe, kapacitet, slobodan prostor, RAM količina, vrsta, brzina i zauzeće.</span></div></div>
+            <div class="check"><span class="dot"></span><div><b>Disk, memorija i stanje</b><span>HDD/SATA SSD/NVMe, kapacitet i slobodan prostor, dostupni health podaci te RAM količina, vrsta, brzina i zauzeće.</span></div></div>
             <div class="check"><span class="dot"></span><div><b>Windows i spremnost</b><span>Verzija sustava, osnovni readiness pokazatelji i dostupna kompatibilnost.</span></div></div>
             <div class="check"><span class="dot"></span><div><b>Mreža</b><span>Aktivna veza, Ethernet/Wi‑Fi, naziv mreže i brzina veze.</span></div></div>
           </div>
@@ -57,8 +58,8 @@
         <div class="step"><div class="n">2</div><b>Pokrenite</b><p>Otvorite program. Nije potrebno birati firmu, bazu ili slati ZIP izvještaj.</p></div>
         <div class="step"><div class="n">3</div><b>Gotovo</b><p>Program potvrđuje zaprimanje, a Zagreb Data dobiva aktualnu snimku u Fleet sustavu.</p></div>
       </div>
-      <div class="privacy"><b>Privatnost:</b> PC Check prikuplja tehničke podatke potrebne za procjenu računala i identifikaciju Apross instalacije. Ne prikuplja sadržaj vaših dokumenata, e-mail poruka ni lozinke. Slanje prema ZGData Fleet servisu odvija se preko HTTPS-a.</div>
-      <div class="footer-row"><span>ZGData PC Check · Fleet 0.4.1</span><span>Podrška: <a href="mailto:toolkit@zgdata.hr">toolkit@zgdata.hr</a> · <a href="../">ZGData Toolkit</a></span></div>
+      <div class="privacy"><b>Privatnost:</b> PC Check prikuplja tehničke podatke potrebne za procjenu računala i identifikaciju Apross instalacije. Ne čita sadržaj vaših dokumenata, e-mail poruka ni lozinke. Slanje prema ZGData Fleet servisu odvija se preko HTTPS-a.</div>
+      <div class="footer-row"><span>ZGData PC Check · sigurna tehnička provjera računala</span><span>Podrška: <a href="mailto:toolkit@zgdata.hr">toolkit@zgdata.hr</a> · <a href="../">ZGData Toolkit</a></span></div>
     </section>
   </main>
 </body>
