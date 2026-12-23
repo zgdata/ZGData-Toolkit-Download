@@ -1,17 +1,17 @@
-## Current 1.4.0 build - 03.09.2026.
+## Current 1.4.1 build - 23.12.2026.
 
-Current production build adds **Account / Mail / Connection Rescue** and **Network Discovery / Asset Scanner V1-V5** while retaining all existing SysAdmin Hub modules. The public download artifact is ZgDataToolkit-1.4.0-win-x64.zip; ZgDataToolkit-latest-win-x64.zip points to the same current build.
+UI hotfix: main panel scrolling and display scaling. The official signed production package is available through [GitHub Releases](https://github.com/zgdata/ZGData-Toolkit-Download/releases/download/v1.4.1-signed-20261223/ZgDataToolkit-1.4.1-win-x64-signed.zip). Older ZIP files committed to the repository are archived builds; use the signed release above.
 # ZgData Toolkit Download
 
 Službeni repozitorij za distribuciju aplikacije **ZgData Toolkit** i objavu stranice `toolkit.zgdata.hr`.
 
 ## Trenutna verzija
 
-**1.3.0 - Printer Diagnostics & Repair**  
-Objavljeno: 13.08.2026.
+**1.4.1 - UI hotfix**  
+Objavljeno: 23.12.2026.
 
 ### Preuzimanje
-- `ZgDataToolkit-1.3.0-win-x64.zip` - verzionirani produkcijski paket
+- [ZgDataToolkit-1.4.1-win-x64-signed.zip](https://github.com/zgdata/ZGData-Toolkit-Download/releases/download/v1.4.1-signed-20261223/ZgDataToolkit-1.4.1-win-x64-signed.zip) - potpisani produkcijski paket
 - `documentation.pdf` - aktualne upute za korištenje i čitanje rezultata
 - `release-notes.txt` - novosti i potpuna povijest verzija
 

@@ -1,4 +1,16 @@
-ZGDATA TOOLKIT 1.4.0 - CURRENT BUILD - 03.09.2026.
+ZGDATA TOOLKIT 1.4.1 - POTPISANO IZDANJE - 23.12.2026.
+
+ISPRAVAK KORISNIČKOG SUČELJA
+- Omogućeno vertikalno skrolanje glavnog dijagnostičkog panela.
+- Poboljšan prikaz na manjim zaslonima i pri povećanom skaliranju.
+- Dijagnostičke funkcionalnosti nisu mijenjane.
+- Digitalni potpis: Zagreb Data d.o.o.; potpis i vremenski žig provjereni.
+
+Službeni paket: ZgDataToolkit-1.4.1-win-x64-signed.zip
+Preuzimanje: https://github.com/zgdata/ZGData-Toolkit-Download/releases/download/v1.4.1-signed-20261223/ZgDataToolkit-1.4.1-win-x64-signed.zip
+SHA256: F54C1EF3D9AF54E4B4E36717EB6B68A7A13861DC201442E001D7BFB6347C30F2
+
+ZGDATA TOOLKIT 1.4.0 - PRETHODNO IZDANJE - 03.09.2026.
 
 NOVO - ACCOUNT / MAIL / CONNECTION RESCUE
 - Outlook/Mail profile inventory i sigurni migration prečaci.

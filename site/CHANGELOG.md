@@ -1,4 +1,11 @@
-## 1.4.0 current build - 2026-09-03
+## 1.4.1 - 2026-12-23
+
+- Fixed scrolling of the main diagnostic content area and improved layout on smaller/high-DPI displays.
+- No changes to diagnostic functionality.
+- Signed production package: [ZgDataToolkit-1.4.1-win-x64-signed.zip](https://github.com/zgdata/ZGData-Toolkit-Download/releases/download/v1.4.1-signed-20261223/ZgDataToolkit-1.4.1-win-x64-signed.zip).
+- Verified ZIP SHA256: `F54C1EF3D9AF54E4B4E36717EB6B68A7A13861DC201442E001D7BFB6347C30F2`.
+
+## 1.4.0 previous build - 2026-09-03
 
 - Account / Mail / Connection Rescue: credential impact, mapped drive/NAS rescue, service/task dependencies, safe reconnect and browser password-manager UX.
 - Network Discovery / Asset Scanner V1-V5: LAN inventory, hostname/MAC/vendor, service/port discovery, SMB shares, device classification, Wake-on-LAN, history/compare and HTML/CSV reports.
